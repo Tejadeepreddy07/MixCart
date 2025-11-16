@@ -24,7 +24,6 @@ It supports complete online shopping functionality with separate dashboards for 
 ### **Tools**
 - Maven  
 - Postman  
-- VS Code / IntelliJ IDEA  
 
 ---
 
