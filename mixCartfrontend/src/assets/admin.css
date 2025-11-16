@@ -1,0 +1,93 @@
+.admin-container {
+  min-height: 100vh;
+  /* background: linear-gradient(135deg,#000428,#004e92); */
+  color: white;
+  padding: 20px 40px;
+}
+
+/* Header */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4b0082;
+  padding: 15px 25px;
+  border-radius: 12px;
+  color: white;
+}
+
+.logout-btn {
+  background: #ff0066;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #ff3399;
+}
+
+/* Title */
+.admin-title {
+  margin-top: 30px;
+  font-size: 32px;
+  text-align: center;
+}
+
+/* Dashboard Grids */
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);   /* 2 columns */
+  grid-template-rows: repeat(2, auto);     /* 2 rows */
+  gap: 25px;
+  margin-top: 40px;
+  max-width: 900px;                        /* keeps it centered */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.admin-card {
+  background: linear-gradient(145deg, #6a00ff, #b100ff);
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(255, 0, 255, 0.2);
+}
+
+.admin-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.admin-card .count {
+  font-size: 2.4rem;
+  font-weight: bold;
+}
+
+/* Footer */
+.admin-footer {
+  margin-top: 50px;
+  text-align: center;
+  opacity: 0.8;
+}
+@media (max-width: 768px) {
+  .admin-grid {
+    grid-template-columns: 1fr;  /* Mobile = 1 column */
+  }
+}
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.admin-card:hover {
+ transform: scale(1.02);
+ cursor: pointer;
+}

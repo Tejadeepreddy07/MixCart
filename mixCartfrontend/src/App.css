@@ -1,0 +1,207 @@
+/* ===========================
+   MIXCART GLOBAL THEME
+   =========================== */
+
+/* 🎨 COLOR VARIABLES */
+:root {
+  --color-rich-black: #111827;
+  --color-cream: #F3F9D2;
+  --color-bright-orange: #ED6401;
+  --color-jordy-blue: #9BBBE5;
+  --color-mint-green: #10B981;
+  --color-white: #ffffff;
+}
+
+/* 🌎 GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: black;
+  min-height: 100vh;
+  padding: 30px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===========================
+   HEADER / NAVBAR
+   =========================== */
+header {
+  background-color: var(--color-rich-black);
+  color: var(--color-white);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+nav a {
+  color: var(--color-jordy-blue);
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--color-mint-green);
+}
+
+/* ===========================
+   PRODUCT CARDS
+   =========================== */
+.product-card {
+  background-color: var(--color-white);
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.product-title {
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.product-price {
+  color: var(--color-bright-orange);
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+/* ===========================
+   BUTTONS
+   =========================== */
+.btn {
+  background-color: var(--color-bright-orange);
+  color: var(--color-white);
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #f97316;
+}
+
+.btn-success {
+  background-color: var(--color-mint-green);
+}
+
+.btn-success:hover {
+  background-color: #059669;
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+footer {
+  background-color: var(--color-rich-black);
+  color: var(--color-white);
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* ===========================
+   FORMS (Login / Registration)
+   =========================== */
+form {
+  background-color: var(--color-white);
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+form input {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form input:focus {
+  outline: none;
+  border-color: var(--color-jordy-blue);
+}
+
+/* ===========================
+   CATEGORY NAVIGATION
+   =========================== */
+.category-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.category-nav button {
+  background-color: var(--color-jordy-blue);
+  color: var(--color-rich-black);
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.category-nav button:hover {
+  background-color: var(--color-mint-green);
+  color: var(--color-white);
+}
+
+/* ===========================
+   UTILITIES
+   =========================== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}

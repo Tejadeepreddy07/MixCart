@@ -1,0 +1,258 @@
+.order-history-container {
+    width: 100%;
+  /* padding: 40px; */
+  color: white;
+   /* border-radius: 10px; */
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1f1f2e;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.order-table th,
+.order-table td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+.order-table th {
+  background: #6f42c1;
+  color: #fff;
+  /* border-radius: 40px; */
+}
+
+.order-table tr:hover {
+  background: #292944;
+}
+
+.order-history-container h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #00b4d8;
+}
+
+.order-table {
+  width: 100%;
+  overflow-x: auto; /* horizontal scroll for small screens */
+  border-radius: 12px;
+}
+
+.order-table::-webkit-scrollbar {
+  height: 8px;
+}
+
+.order-table::-webkit-scrollbar-thumb {
+  background: #00b4d8;
+  border-radius: 6px;
+}
+
+.order-table::-webkit-scrollbar-thumb:hover {
+  background: #0096c7;
+}
+.order-details {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.order-details h4 {
+  color: #bb86fc;
+  margin-bottom: 8px;
+}
+
+.order-details ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.order-details li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 14px;
+}
+
+.order-details img {
+  border-radius: 8px;
+}
+
+/* === Responsive Fix: Keep Table Scrollable === */
+@media (max-width: 768px) {
+  .order-history-container {
+    padding: 15px;
+  }
+
+  .order-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap; /* Prevent breaking table cells */
+  }
+
+  .order-table th, .order-table td {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+}
+.filters-wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  gap: 10px;
+}
+
+.search-input,
+.status-dropdown {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 50%;
+}
+
+.status-dropdown {
+  width: 30%;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.pagination button {
+  padding: 6px 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background: #333;
+  color: white;
+}
+
+.active-row {
+  background: #f3f3f3;
+}
+/* === CARD LAYOUT GRID → FIXED 2×2 FORMAT === */
+.order-card-container {
+  
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* always 2 cards per row */
+  gap: 18px;
+  margin-top: 20px;
+}
+
+
+.order-card {
+  background: white;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+}
+
+.order-card-active {
+  border: 2px solid #4a90e2;
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-date {
+  color: gray;
+  font-size: 13px;
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: white;
+}
+
+.tag.pending { background: orange; }
+.tag.packed { background: #5c6bc0; }
+.tag.shipped { background: #039be5; }
+.tag.delivered { background: green; }
+.tag.processing { background: blue; }
+.order-info p {
+  margin: 4px 0;
+}
+
+.order-details-section {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.items-list .item-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  color: black;
+}
+
+.items-list img {
+  width: 55px;
+  height: 55px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.status-history li {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  padding: 6px 14px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.filters-wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  gap: 10px;
+}
+
+.search-input,
+.status-dropdown {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+@media (max-width: 768px) {
+  .order-card-container {
+    grid-template-columns: repeat(1, 1fr); /* 1 card per row on mobile */
+  }
+}
