@@ -10,7 +10,7 @@ It supports complete online shopping functionality with separate dashboards for 
 ### **Frontend**
 - React.js
 - Axios
-- Bootstrap / Tailwind CSS
+- Bootstrap 
 
 ### **Backend**
 - Spring Boot
